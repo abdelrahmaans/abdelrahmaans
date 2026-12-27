@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/abdelrahmaans/abdelrahmaans/main/header-banner.png" alt="Abdelrahman Ahmed — Full-Stack Developer (.NET + Angular)" width="100%"/>
+  <img src="https://raw.githubusercontent.com/abdelrahmaans/abdelrahmaans/main/header-banner-v2.png" alt="Abdelrahman Ahmed — Full-Stack Developer (.NET + Angular)" width="100%"/>
 </p>
 
 <p align="center">
